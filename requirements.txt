@@ -61,3 +61,4 @@ memento_client==0.6.1
 
 # optional but also needed for tests
 fake-useragent >= 2.2.0
+urllib3>=2.6.3 # not directly required, pinned by Snyk to avoid a vulnerability
